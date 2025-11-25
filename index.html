@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>塑膠回收查詢系統</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 可選：引入圖標庫（若需要） -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="title">塑膠回收資訊查詢系統</h1>
+            <p class="subtitle">輸入物品名稱，查詢對應的回收方式與環保建議</p>
+        </header>
+
+        <!-- 查詢區域 -->
+        <section class="search-section">
+            <input type="text" id="searchInput" placeholder="請輸入物品名稱（如：寶特瓶、吸管）">
+            <button id="searchBtn"><i class="fas fa-search"></i> 查詢</button>
+            <button id="clearBtn"><i class="fas fa-times"></i> 清空</button>
+        </section>
+
+        <!-- 查詢結果區域（默認隱藏） -->
+        <section id="resultArea" class="result-section"></section>
+
+        <!-- 後台操作按鈕（默認隱藏） -->
+        <section id="adminBtns" class="admin-section">
+            <button id="addBtn"><i class="fas fa-plus"></i> 新增資料</button>
+            <button id="editBtn"><i class="fas fa-edit"></i> 修改資料</button>
+            <button id="backstageBtn"><i class="fas fa-cog"></i> 後台管理</button>
+        </section>
+
+        <!-- 密碼驗證彈窗（默認隱藏） -->
+        <div id="passwordModal" class="modal">
+            <div class="modal-content">
+                <h3>管理員驗證</h3>
+                <input type="password" id="passwordInput" placeholder="請輸入管理員密碼">
+                <div class="modal-btns">
+                    <button id="verifyBtn">驗證</button>
+                    <button id="closeModal">關閉</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 頁腳 -->
+        <footer>
+            <p>© 2025 塑膠回收查詢系統 | 環保從分類開始</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
